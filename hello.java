@@ -1,7 +1,5 @@
-class Hello
-  {
-    publiv static void main(string args[])
-    {
-      System.ou.println("Hello world");
+class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello Priyanka!");
     }
-  }
+}
